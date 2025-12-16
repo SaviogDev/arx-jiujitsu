@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  width="64"
+  height="64"
+  fill="none"
+>
+  <!-- Faixa principal -->
+  <rect
+    x="40"
+    y="220"
+    width="432"
+    height="72"
+    rx="12"
+    fill="#c9a227"
+  />
+
+  <!-- Nó da faixa -->
+  <rect
+    x="210"
+    y="200"
+    width="92"
+    height="112"
+    rx="10"
+    fill="#b18f1f"
+  />
+
+  <!-- Pontas da faixa -->
+  <polygon
+    points="40,292 120,360 120,292"
+    fill="#c9a227"
+  />
+  <polygon
+    points="472,292 392,360 392,292"
+    fill="#c9a227"
+  />
+
+  <!-- Detalhes internos -->
+  <line
+    x1="60"
+    y1="250"
+    x2="452"
+    y2="250"
+    stroke="#0a0a0a"
+    stroke-width="4"
+    opacity="0.3"
+  />
+  <line
+    x1="60"
+    y1="270"
+    x2="452"
+    y2="270"
+    stroke="#0a0a0a"
+    stroke-width="4"
+    opacity="0.3"
+  />
+</svg>

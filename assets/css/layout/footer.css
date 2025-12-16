@@ -1,0 +1,21 @@
+.footer {
+  background-color: #050505;
+  padding: 4rem 0;
+}
+
+.footer__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  text-align: center;
+}
+
+.footer img {
+  height: 5rem;
+}
+
+.footer p {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+}

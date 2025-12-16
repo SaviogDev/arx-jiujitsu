@@ -1,0 +1,28 @@
+/* ===============================
+   VARIABLES - ARX JIU-JITSU
+   =============================== */
+
+:root {
+  /* Cores principais */
+  --color-black: #000000;
+  --color-black-light: #0d0d0d;
+  --color-white: #ffffff;
+  --color-gray: #b3b3b3;
+  --color-gold: #c9a227;
+
+  /* Tipografia */
+  --font-primary: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Tamanhos */
+  --max-width: 1200px;
+  --section-padding: 6rem;
+
+  /* Transições */
+  --transition-fast: 0.3s ease;
+  --transition-medium: 0.5s ease;
+
+  /* Bordas */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+}
+/* Dark Mode */

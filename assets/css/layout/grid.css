@@ -1,0 +1,40 @@
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Sections */
+.section {
+  padding: var(--section-padding);
+}
+
+/* Section Header */
+.section__header {
+  margin-bottom: 4rem;
+  text-align: center;
+}
+
+.section__header h2 {
+  color: var(--text-primary);
+}
+
+.section__line {
+  display: block;
+  width: 6rem;
+  height: 0.4rem;
+  background-color: var(--color-gold);
+  margin: 1.6rem auto 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section {
+    padding: 6rem 0;
+  }
+
+  .section__header h2 {
+    font-size: 3rem;
+  }
+}

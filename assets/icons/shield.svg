@@ -1,0 +1,44 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  width="64"
+  height="64"
+  fill="none"
+>
+  <!-- Contorno do escudo -->
+  <path
+    d="M256 24
+       L416 96
+       V256
+       C416 352 336 424 256 488
+       C176 424 96 352 96 256
+       V96
+       Z"
+    fill="#0a0a0a"
+    stroke="#c9a227"
+    stroke-width="16"
+  />
+
+  <!-- Divisão central -->
+  <line
+    x1="256"
+    y1="80"
+    x2="256"
+    y2="420"
+    stroke="#c9a227"
+    stroke-width="6"
+    opacity="0.8"
+  />
+
+  <!-- Detalhe superior -->
+  <path
+    d="M176 144
+       H336
+       V184
+       C336 224 296 248 256 264
+       C216 248 176 224 176 184
+       Z"
+    fill="#c9a227"
+    opacity="0.9"
+  />
+</svg>

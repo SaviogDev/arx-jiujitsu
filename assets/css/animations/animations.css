@@ -1,0 +1,42 @@
+/* ===============================
+   ANIMATIONS - ARX JIU-JITSU
+   =============================== */
+
+/* Reveal padrão ao scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Logo animation */
+@keyframes logoReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.logo-animated {
+  animation: logoReveal 1s ease forwards;
+}
+
+/* Hover suave em cards */
+.card-hover {
+  transition: transform var(--transition-fast),
+              box-shadow var(--transition-fast);
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}

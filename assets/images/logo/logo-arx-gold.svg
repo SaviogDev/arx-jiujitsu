@@ -1,0 +1,20 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 300 300"
+  width="120"
+  height="120"
+>
+  <rect width="300" height="300" fill="#0a0a0a"/>
+
+  <text
+    x="50%"
+    y="55%"
+    text-anchor="middle"
+    fill="#c9a227"
+    font-size="120"
+    font-family="Arial Black, sans-serif"
+    letter-spacing="10"
+  >
+    ARX
+  </text>
+</svg>
